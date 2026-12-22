@@ -1,0 +1,42 @@
+<div class="col-sm-6 clearfix team-member">
+  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ include.member.photo }}" class="img-responsive team-photo" alt="{{ include.member.name }}" />
+  <h4>{{ include.member.name }}</h4>
+  <i>{{ include.member.info }} <!--<br>email: <{{ include.member.email }}></i> -->
+  {% if include.member.number_educ and include.member.number_educ > 0 %}
+  <ul class="team-education">
+    {% if include.member.number_educ == 1 %}
+    <li>{{ include.member.education1 }}</li>
+    {% endif %}
+
+    {% if include.member.number_educ == 2 %}
+    <li>{{ include.member.education1 | markdownify }}</li>
+    <li>{{ include.member.education2 | markdownify }}</li>
+    {% endif %}
+
+    {% if include.member.number_educ == 3 %}
+    <li>{{ include.member.education1 }}</li>
+    <li>{{ include.member.education2 }}</li>
+    <li>{{ include.member.education3 }}</li>
+    {% endif %}
+
+    {% if include.member.number_educ == 4 %}
+    <li>{{ include.member.education1 }}</li>
+    <li>{{ include.member.education2 }}</li>
+    <li>{{ include.member.education3 }}</li>
+    <li>{{ include.member.education4 }}</li>
+    {% endif %}
+
+    {% if include.member.number_educ == 5 %}
+    <li>{{ include.member.education1 }}</li>
+    <li>{{ include.member.education2 }}</li>
+    <li>{{ include.member.education3 }}</li>
+    <li>{{ include.member.education4 }}</li>
+    <li>{{ include.member.education5 }}</li>
+    {% endif %}
+  </ul>
+  {% endif %}
+
+  {% if include.member.bio %}
+  <div class="team-bio">{{ include.member.bio | markdownify }}</div>
+  {% endif %}
+</div>

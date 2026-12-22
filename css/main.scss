@@ -66,6 +66,32 @@ firstp {
 #picid img { margin: 6px 3px 60px 6px; border-radius:1%; box-shadow: 2px 2px 5px #888888 }
 #gridid .row { margin-bottom: 24px; }
 
+#gridid .team-member { margin-bottom: 18px; }
+#gridid .team-photo {
+	float: left;
+	width: 28%;
+	max-width: 140px;
+	height: auto;
+	aspect-ratio: 1 / 1;
+	object-fit: cover;
+}
+#gridid .team-member h4 { margin-top: 16px; margin-bottom: 6px; }
+#gridid .team-education {
+	overflow: hidden;
+	padding-left: 18px;
+	margin-bottom: 8px;
+}
+#gridid .team-bio {
+	clear: both;
+	margin-top: 10px;
+	margin-bottom: 8px;
+}
+#gridid .team-bio p {
+	margin-bottom: 8px;
+	line-height: 1.55;
+	text-align: left;
+}
+
 
 /* Grid overrides */
 .col-sm-1, .col-sm-2, .col-sm-3, .col-sm-5, .col-sm-6,

@@ -4,7 +4,27 @@
   email: b
   number_educ: 1
   education1: BA Neuroscience, Notre Dame, 2024
-  
+
+- name: Claire Duan
+  photo: logo_McGrawLab.png
+  info: PhD student, NUIN
+  email: b
+  number_educ: 1
+  education1: BA Computational Biology and Neurobiology, minor in Music, Cornell University
+  bio: |
+    Claire is a 2nd year PhD student from NUIN. She received her B.A. in Computational Biology and Neurobiology with a minor in Music from Cornell University. She was drawn to the McGraw Lab by its breadth of research directions and the opportunities to combine computational methods with clinical questions under the mentorship of a physician-scientist. Outside the lab, Claire enjoys exploring different neighborhoods, reading, and playing gamelan.
+
+    Fun fact: she can juggle three balls while riding a unicycle
+
+- name: Thomas Duong
+  photo: thomas_duong.jpg
+  info: PhD student, NUIN
+  email: b
+  number_educ: 1
+  education1: BS Biomedical Sciences and Microbiology, University of Iowa
+  bio: |
+    Thomas Duong is a second-year PhD student in the Northwestern University Interdepartmental Neuroscience (NUIN) program. His interest in neuroscience began after sports-related concussions sparked a deep curiosity about the complex role of the brain. He later pursued that interest as an undergraduate, where he earned degrees in biomedical sciences and microbiology and investigated the central mechanisms of migraine under the guidance of Dr. Andrew Russo at the University of Iowa. His current work with Dr. Christopher McGraw uses a multispecies approach to investigate the genetic and molecular underpinnings of epilepsy, with the goal of uncovering new therapeutics and treatments for patients in the future. Outside the lab, he enjoys cycling along Lakeshore Trail, playing drums (from classic rock drum covers to orchestral percussion), and learning how to cook food. He also loves exploring new restaurants, traveling, and cheering on Iowa/Chicago sports teams.
+
 - name: "This could be you !"
   photo: logo_McGrawLab.png
   info: See <a href="https://mcgrawcm.github.io/McGrawLab/joinus">openings</a> for more info
