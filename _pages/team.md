@@ -9,7 +9,7 @@ permalink: /team/
 # Meet the McGraw Lab Team
 
 <div markdown="0">
-<p class="team-intro"><strong>We are looking for new PhD students and Postdocs to join the team</strong> <a href="{{ '/joinus/' | relative_url }}">(see openings)</a>.</p>
+<p class="team-intro"><strong>We are looking for postdocs and research staff to join the team</strong> <a href="{{ '/joinus/' | relative_url }}">(see openings)</a>.</p>
 
 <nav class="team-jump" aria-label="Team sections">
   <a href="#staff">Staff</a>
@@ -50,7 +50,7 @@ permalink: /team/
 
 <aside class="team-cta">
   <h2>Join the McGraw Lab</h2>
-  <p>We are looking for new PhD students, postdocs, and research staff. See current openings and how to apply.</p>
+  <p>We are looking for postdocs and research staff. See current openings and how to apply.</p>
   <p><a class="btn btn-primary" href="{{ '/joinus/' | relative_url }}">See openings</a></p>
 </aside>
 

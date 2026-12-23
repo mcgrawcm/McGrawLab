@@ -25,9 +25,6 @@ _Compensation_
 
 Please send a cover letter describing your interest in the Fellowship along with your CV and contact information for three references by email to [Dr. Chris McGraw](mailto:Christopher.mcgraw@northwestern.edu). 
 
-## Graduate students 
-Dr. McGraw is currently a member of NUIN, CGM, and is amenable to joining other graduate programs as necessary. Typical rotation projects may be wet-lab, involving animal models of epilepsy (zebrafish, mouse), molecular biology (methods development), or dry lab (data analysis). With appropriate co-mentorship, engineering projects (lab automation) are also of great interest. Applicants should send me an [email](mailto:christopher.mcgraw@northwestern.edu) to apply. 
-
 ## Research tech/lab manager
 The McGraw Lab is recruiting for an experienced lab manager, ideally with 2+ years of animal research (mouse, EEG), and lab management experience. Please see the NUJobs posting to apply and send me an [email](mailto:christopher.mcgraw@northwestern.edu).
 
