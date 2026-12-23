@@ -1,5 +1,5 @@
 <div class="col-sm-6 clearfix team-member">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ include.member.photo }}" class="img-responsive team-photo" alt="{{ include.member.name }}" />
+  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ include.member.photo }}" class="img-responsive {% if include.member.photo == 'logo_McGrawLab.png' %}team-logo{% else %}team-photo{% endif %}" alt="{{ include.member.name }}" />
   <h4>{{ include.member.name }}</h4>
   <i>{{ include.member.info }} <!--<br>email: <{{ include.member.email }}></i> -->
   {% if include.member.number_educ and include.member.number_educ > 0 %}

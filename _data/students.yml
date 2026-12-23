@@ -1,11 +1,6 @@
-#- name:
-#  photo: rock.jpg
-#  info:
-#  email:
-#  number_educ:
-#  education1:
-#  education2:
-#  education3:
-#  education4:
-
-
+- name: Austin Okada
+  photo: austin_okada.jpg
+  info: Northwestern University Undergraduate
+  email: b
+  number_educ: 0
+  education1:

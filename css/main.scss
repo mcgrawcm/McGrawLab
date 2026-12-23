@@ -67,15 +67,33 @@ firstp {
 #gridid .row { margin-bottom: 24px; }
 
 #gridid .team-member { margin-bottom: 18px; }
-#gridid .team-photo {
+#gridid .team-photo,
+#gridid .team-logo {
 	float: left;
-	width: 28%;
-	max-width: 140px;
+	display: block;
+	width: 140px;
+	max-width: 32%;
 	height: auto;
+}
+#gridid .team-photo {
+	height: 140px;
 	aspect-ratio: 1 / 1;
 	object-fit: cover;
+	object-position: center 18%;
 }
-#gridid .team-member h4 { margin-top: 16px; margin-bottom: 6px; }
+#gridid .team-member h4,
+#gridid .col-sm-6 h4 { margin-top: 16px; margin-bottom: 6px; }
+
+@media (max-width: 767px) {
+	#gridid .team-photo,
+	#gridid .team-logo {
+		width: 96px;
+		max-width: 32%;
+	}
+	#gridid .team-photo {
+		height: 96px;
+	}
+}
 #gridid .team-education {
 	overflow: hidden;
 	padding-left: 18px;

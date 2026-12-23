@@ -1,6 +1,14 @@
 # database of alumni members 
 # n.b. formatting requires a leading '-' w/o whitespace at the beginning of each block
 
+- name: Ricky Avalos
+  photo: logo_McGrawLab.png
+  duration: NUIN Rotation Student, 4/2025
+  info: Former rotation student
+  email: b
+  number_educ: 1
+  education1:
+
 - name: Guoqi Zhang MD
   photo: logo_McGrawLab.png
   duration: Research Tech, 2020 - 2025

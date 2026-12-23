@@ -1,5 +1,5 @@
 - name: Marisha Dhakal
-  photo: logo_McGrawLab.png
+  photo: marisha_dhakal.jpg
   info: Data Analyst Associate, started Dec 2024
   email: b
   number_educ: 2
@@ -7,7 +7,7 @@
   education2: BSc, Computer Engineering, Tribhuvan University 2020
 
 - name: Yuchen Bi
-  photo: logo_McGrawLab.png
+  photo: yuchen_bi.png
   info: Data Analysis Associate
   email: b
   number_educ: 2
@@ -17,16 +17,16 @@
     Yuchen Bi earned his bachelor's degree in Computer Science from UC Santa Barbara and his master's degree in Data Science from Northwestern University. He is currently a Data Analysis Associate in the McGraw Lab, where he focuses on applying large language models and AI to clinical data analysis and epilepsy research. With a background in computer science and data science, he is interested in bridging the gap between technology and medicine and using AI to solve real-world clinical problems. Before joining the lab, he worked at Huawei as a software engineer and data engineer. Outside of work, he enjoys fishing, hiking, and traveling.
 
 - name: Yimeng Zhao
-  photo: logo_McGrawLab.png
-  info: Research Technologist
+  photo: yimeng_zhao.png
+  info: Research Technician and Lab Manager
   email: b
   number_educ: 1
   education1: BS, Molecular and Cellular Biology, University of Illinois at Urbana-Champaign (UIUC) 2022
   bio: |
-    Yimeng is a Research Technologist. She earned her B.S. in Molecular and Cellular Biology from the University of Illinois Urbana-Champaign. Her interest in science stems from her curiosity about the biological mechanisms underlying human diseases and how scientific discoveries can improve patient care. She joined the McGraw Lab to deepen her understanding of neurological disorders and contribute to the development of new treatment options for patients with refractory epilepsy. A fun fact about Yimeng is that she collects refrigerator magnets from the places she visits. Outside the lab, she enjoys spending time with her family, friends, and her dog, Milo.
+    Yimeng is a Research Technician and Lab Manager. She earned her B.S. in Molecular and Cellular Biology from the University of Illinois Urbana-Champaign. Her interest in science stems from her curiosity about the biological mechanisms underlying human diseases and how scientific discoveries can improve patient care. She joined the McGraw Lab to deepen her understanding of neurological disorders and contribute to the development of new treatment options for patients with refractory epilepsy. A fun fact about Yimeng is that she collects refrigerator magnets from the places she visits. Outside the lab, she enjoys spending time with her family, friends, and her dog, Milo.
 
 - name: Rachel Wise
-  photo: logo_McGrawLab.png
+  photo: rachel_wise.jpg
   info: Clinical Research Coordinator
   email: b
   number_educ: 3
