@@ -1,49 +1,43 @@
 - name: Marisha Dhakal
   photo: marisha_dhakal.jpg
-  info: Data Analyst Associate, started Dec 2024
-  email: b
-  number_educ: 2
-  education1: MS Computer Science, Florida International University 2023
-  education2: BSc, Computer Engineering, Tribhuvan University 2020
+  photo_width: 300
+  photo_height: 400
+  info: Data Analysis Associate, started Dec 2024
+  education:
+    - MS Computer Science, Florida International University 2023
+    - BSc, Computer Engineering, Tribhuvan University 2020
 
 - name: Yuchen Bi
   photo: yuchen_bi.png
+  photo_width: 131
+  photo_height: 165
   info: Data Analysis Associate
-  email: b
-  number_educ: 2
-  education1: BS Computer Science, UC Santa Barbara
-  education2: MS Data Science, Northwestern University
+  education:
+    - BS Computer Science, UC Santa Barbara
+    - MS Data Science, Northwestern University
   bio: |
     Yuchen Bi earned his bachelor's degree in Computer Science from UC Santa Barbara and his master's degree in Data Science from Northwestern University. He is currently a Data Analysis Associate in the McGraw Lab, where he focuses on applying large language models and AI to clinical data analysis and epilepsy research. With a background in computer science and data science, he is interested in bridging the gap between technology and medicine and using AI to solve real-world clinical problems. Before joining the lab, he worked at Huawei as a software engineer and data engineer. Outside of work, he enjoys fishing, hiking, and traveling.
 
 - name: Yimeng Zhao
-  photo: yimeng_zhao.png
+  photo: yimeng_zhao.jpg
+  photo_width: 300
+  photo_height: 400
   info: Research Technician and Lab Manager
-  email: b
-  number_educ: 1
-  education1: BS, Molecular and Cellular Biology, University of Illinois at Urbana-Champaign (UIUC) 2022
+  education:
+    - BS, Molecular and Cellular Biology, University of Illinois at Urbana-Champaign (UIUC) 2022
   bio: |
     Yimeng is a Research Technician and Lab Manager. She earned her B.S. in Molecular and Cellular Biology from the University of Illinois Urbana-Champaign. Her interest in science stems from her curiosity about the biological mechanisms underlying human diseases and how scientific discoveries can improve patient care. She joined the McGraw Lab to deepen her understanding of neurological disorders and contribute to the development of new treatment options for patients with refractory epilepsy. A fun fact about Yimeng is that she collects refrigerator magnets from the places she visits. Outside the lab, she enjoys spending time with her family, friends, and her dog, Milo.
 
 - name: Rachel Wise
   photo: rachel_wise.jpg
+  photo_width: 400
+  photo_height: 400
   info: Clinical Research Coordinator
-  email: b
-  number_educ: 3
-  education1: BA Business Management and Economics
-  education2: MBA
-  education3: Post-baccalaureate pre-medicine certificate, Northwestern University
+  education:
+    - BA Business Management and Economics
+    - MBA
+    - Post-baccalaureate pre-medicine certificate, Northwestern University
   bio: |
     Rachel Wise earned her BA in Business Management and Economics and an MBA, and is completing a post-baccalaureate pre-medicine certificate at Northwestern University. She joined the McGraw Lab as a student researcher and is now a clinical research coordinator supporting epilepsy research studies. After working in software development, she decided to switch careers and pursue medicine. She is drawn to working with patients as she prepares to apply to medical school.
 
     She currently also works part-time as an EMT and for a nonprofit that provides sports programs for kids with disabilities. Outside of work she enjoys running along the lakefront and spending time with her dogs.
-
-- name: "This could be you !"
-  photo: logo_McGrawLab.png
-  info_bad: See [openings]({{ site.baseurl }}{% link _pages/recruitment.md %}) for more info
-  info: See <a href="https://mcgrawcm.github.io/McGrawLab/joinus">openings</a> for more info
-  email: b
-  number_educ: 0
-  education1:
-  education2:
-  education3:

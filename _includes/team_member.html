@@ -1,42 +1,9 @@
-<div class="col-sm-6 clearfix team-member">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ include.member.photo }}" class="img-responsive {% if include.member.photo == 'logo_McGrawLab.png' %}team-logo{% else %}team-photo{% endif %}" alt="{{ include.member.name }}" />
-  <h4>{{ include.member.name }}</h4>
-  <i>{{ include.member.info }} <!--<br>email: <{{ include.member.email }}></i> -->
-  {% if include.member.number_educ and include.member.number_educ > 0 %}
-  <ul class="team-education">
-    {% if include.member.number_educ == 1 %}
-    <li>{{ include.member.education1 }}</li>
-    {% endif %}
-
-    {% if include.member.number_educ == 2 %}
-    <li>{{ include.member.education1 | markdownify }}</li>
-    <li>{{ include.member.education2 | markdownify }}</li>
-    {% endif %}
-
-    {% if include.member.number_educ == 3 %}
-    <li>{{ include.member.education1 }}</li>
-    <li>{{ include.member.education2 }}</li>
-    <li>{{ include.member.education3 }}</li>
-    {% endif %}
-
-    {% if include.member.number_educ == 4 %}
-    <li>{{ include.member.education1 }}</li>
-    <li>{{ include.member.education2 }}</li>
-    <li>{{ include.member.education3 }}</li>
-    <li>{{ include.member.education4 }}</li>
-    {% endif %}
-
-    {% if include.member.number_educ == 5 %}
-    <li>{{ include.member.education1 }}</li>
-    <li>{{ include.member.education2 }}</li>
-    <li>{{ include.member.education3 }}</li>
-    <li>{{ include.member.education4 }}</li>
-    <li>{{ include.member.education5 }}</li>
-    {% endif %}
-  </ul>
-  {% endif %}
-
-  {% if include.member.bio %}
-  <div class="team-bio">{{ include.member.bio | markdownify }}</div>
-  {% endif %}
+{% assign photo_url = include.member.photo | prepend: '/images/teampic/' | relative_url %}{% assign photo_class = 'team-photo' %}{% if include.member.photo == 'logo_McGrawLab.png' %}{% assign photo_class = 'team-logo' %}{% endif %}<article class="team-card{% if include.compact %} team-card-compact{% endif %}{% if include.featured %} team-card-featured{% endif %}">
+<img src="{{ photo_url }}" class="{{ photo_class }}" alt="{% if include.alt %}{{ include.alt }}{% else %}{{ include.member.name }}{% endif %}" width="{{ include.member.photo_width | default: 400 }}" height="{{ include.member.photo_height | default: 400 }}"{% if include.lazy %} loading="lazy" decoding="async"{% endif %} />
+<div class="team-card-body">
+<h3 class="team-card-name">{{ include.member.name }}</h3>
+{% if include.member.duration %}<p class="team-role">{{ include.member.duration }}</p>{% if include.member.info %}<p class="team-meta">{{ include.member.info }}</p>{% endif %}{% elsif include.member.info %}<p class="team-role">{{ include.member.info }}</p>{% endif %}
+{% if include.member.education %}<ul class="team-education">{% for item in include.member.education %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+{% if include.member.bio %}<details class="team-bio"><summary>Read bio</summary>{{ include.member.bio | markdownify }}</details>{% endif %}
 </div>
+</article>

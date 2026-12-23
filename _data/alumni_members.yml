@@ -1,58 +1,48 @@
-# database of alumni members 
-# n.b. formatting requires a leading '-' w/o whitespace at the beginning of each block
-
 - name: Ricky Avalos
   photo: logo_McGrawLab.png
+  photo_width: 240
+  photo_height: 280
   duration: NUIN Rotation Student, 4/2025
   info: Former rotation student
-  email: b
-  number_educ: 1
-  education1:
 
 - name: Guoqi Zhang MD
   photo: guoqi_zhang.jpg
+  photo_width: 250
+  photo_height: 250
   duration: Research Tech, 2020 - 2025
   info: Now in Xin Tang Lab (BCH)
-  email: 
-  number_educ: 1
-  education1: 
 
 - name: Muhammed Cagri Bayraktutan MD
   photo: cagri_bayraktutan.png
+  photo_width: 129
+  photo_height: 129
   duration: Research Fellow (MGH, BCH), 2025
   info: Now a Research Fellow at Translational Genomic Medicine Core, Rosamund Stone Zander Translational Neuroscience Center (BCH)
-  email: b
-  number_educ: 1
-  education1: 
 
 - name: Zoe Gardner BA
   photo: zoe_gardner.png
+  photo_width: 134
+  photo_height: 154
   duration: Research Tech, 2023 - 2024
   info: Went to MD/PhD Program, University of Wisconsin-Madison
-  email: 
-  number_educ: 1
-  education1: 
 
 - name: Lauren Licursi BA
   photo: lauren_licursi.jpg
+  photo_width: 400
+  photo_height: 400
   duration: Research Tech, 2023 - 2024
   info: Went to industry, Tevard Biosciences, Boston
-  email: 
-  number_educ: 1
-  education1: 
 
 - name: Cristina Baker BA
   photo: cristina_baker.jpg
+  photo_width: 400
+  photo_height: 400
   duration: Research Tech, 2021-2023
   info: Went to grad school, Norwegian University of Science and Technology (Trondheim)
-  email: 
-  number_educ: 1
-  education1: 
 
 - name: Nivedita Jha MBBS
   photo: nivedita_jha.png
+  photo_width: 129
+  photo_height: 129
   duration: Clinical research Fellow (MGH), 2021-2022
   info: Went to Neurology Residency 2022
-  email: 
-  number_educ: 1
-  education1: 

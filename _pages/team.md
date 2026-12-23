@@ -8,137 +8,56 @@ permalink: /team/
 
 # Meet the McGraw Lab Team
 
- **We are  looking for new PhD students and Postdocs to join the team** [(see openings)]({{ site.url }}{{ site.baseurl }}{% link _pages/recruitment.md %}) **!**
+<div markdown="0">
+<p class="team-intro"><strong>We are looking for new PhD students and Postdocs to join the team</strong> <a href="{{ '/joinus/' | relative_url }}">(see openings)</a>.</p>
 
-## Principal Investigator
+<nav class="team-jump" aria-label="Team sections">
+  <a href="#staff">Staff</a>
+  <a href="#post-docs-grad-students">Post-docs, grad students</a>
+  <a href="#undergraduate-students">Undergraduate students</a>
+  <a href="#alumni">Alumni</a>
+</nav>
+
+<h2 id="principal-investigator">Principal Investigator</h2>
+<div class="team-feature">
 {% for member in site.data.team_pi %}
-<div class="row">
-
-<div class="col-sm-12 clearfix">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="15%" style="float: left" />
-  <h4>{{ member.name }}</h4>
-  <i>{{ member.info }} <!--<br>email: <{{ member.email }}></i> -->
-  <ul style="overflow: hidden">
-  <li> {{ member.education1 }} </li>
-  <li> {{ member.education2 }} </li>
-  <li> {{ member.education3 }} </li>
-  <li> {{ member.education4 }} </li>
-  <li> {{ member.education5 }} </li>
-  <li> {{ member.education6 }} </li>
-  </ul>
-</div>
+{% include team_member.html member=member featured=true alt="Chris McGraw" %}
 {% endfor %}
 </div>
 
-## Staff
-<!-- Load from team_members.yml -->
-{% assign number_printed = 0 %}
+<h2 id="staff">Staff</h2>
+<div class="team-grid">
 {% for member in site.data.team_members %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-{% include team_member.html member=member %}
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
+{% include team_member.html member=member lazy=true %}
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
 </div>
-{% endif %}
 
-## Post-docs, grad students 
-<!-- Load from team_trainees.yml -->
-{% assign number_printed = 0 %}
+<h2 id="post-docs-grad-students">Post-docs, grad students</h2>
+<div class="team-grid">
 {% for member in site.data.team_trainees %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-{% include team_member.html member=member %}
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
+{% include team_member.html member=member lazy=true %}
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
 </div>
-{% endif %}
 
 {% if site.data.students %}
-## Undergraduate students
-<!-- Load from students.yml -->
-{% assign number_printed = 0 %}
+<h2 id="undergraduate-students">Undergraduate students</h2>
+<div class="team-grid">
 {% for member in site.data.students %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-{% include team_member.html member=member %}
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
+{% include team_member.html member=member lazy=true %}
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
 </div>
 {% endif %}
-{% endif %}
 
-## Alumni
-<!-- Load from alumni_members.yml  -->
-{% assign number_printed = 0 %}
+<aside class="team-cta">
+  <h2>Join the McGraw Lab</h2>
+  <p>We are looking for new PhD students, postdocs, and research staff. See current openings and how to apply.</p>
+  <p><a class="btn btn-primary" href="{{ '/joinus/' | relative_url }}">See openings</a></p>
+</aside>
+
+<h2 id="alumni">Alumni</h2>
+<div class="team-grid team-grid-alumni">
 {% for member in site.data.alumni_members %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-<div class="col-sm-6 clearfix">
-  <img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive {% if member.photo == 'logo_McGrawLab.png' %}team-logo{% else %}team-photo{% endif %}" alt="{{ member.name }}" />
-  <h4>{{ member.name }}</h4>
-  <i>{{ member.duration }} <br> Role: {{ member.info }}</i>
-  <ul style="overflow: hidden">
-
-  </ul>
-</div>
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 1 %}
-</div>
-{% endif %}
-
+{% include team_member.html member=member compact=true lazy=true %}
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 2 %}
-{% if even_odd == 1 %}
 </div>
-{% endif %}
+</div>

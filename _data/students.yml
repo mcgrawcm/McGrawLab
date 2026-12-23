@@ -1,13 +1,11 @@
 - name: Austin Okada
   photo: austin_okada.jpg
+  photo_width: 374
+  photo_height: 400
   info: Northwestern University Undergraduate
-  email: b
-  number_educ: 0
-  education1:
 
 - name: Madeline Espinosa
   photo: madeline_espinosa.jpg
+  photo_width: 302
+  photo_height: 400
   info: Northwestern University Undergraduate
-  email: b
-  number_educ: 0
-  education1:
